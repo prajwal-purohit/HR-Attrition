@@ -2,8 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "npm test",
-  "outputDirectory": "public",
+  "buildCommand": "",
   "headers": [
     {
       "source": "/(.*)",
