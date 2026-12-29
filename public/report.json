@@ -1,0 +1,834 @@
+{
+  "dataset": {
+    "total": 1470,
+    "attrition": 237,
+    "stay": 1233,
+    "rate": 0.16122,
+    "holdout": 294,
+    "holdoutAttrition": 39,
+    "baseline": 0.86735,
+    "groups": [
+      {
+        "field": "Department",
+        "values": [
+          {
+            "name": "Human Resources",
+            "count": 63,
+            "rate": 0.19048
+          },
+          {
+            "name": "Research & Development",
+            "count": 961,
+            "rate": 0.1384
+          },
+          {
+            "name": "Sales",
+            "count": 446,
+            "rate": 0.20628
+          }
+        ]
+      },
+      {
+        "field": "OverTime",
+        "values": [
+          {
+            "name": "No",
+            "count": 1054,
+            "rate": 0.10436
+          },
+          {
+            "name": "Yes",
+            "count": 416,
+            "rate": 0.30529
+          }
+        ]
+      },
+      {
+        "field": "JobSatisfaction",
+        "values": [
+          {
+            "name": "1",
+            "count": 289,
+            "rate": 0.22837
+          },
+          {
+            "name": "2",
+            "count": 280,
+            "rate": 0.16429
+          },
+          {
+            "name": "3",
+            "count": 442,
+            "rate": 0.16516
+          },
+          {
+            "name": "4",
+            "count": 459,
+            "rate": 0.11329
+          }
+        ]
+      },
+      {
+        "field": "WorkLifeBalance",
+        "values": [
+          {
+            "name": "1",
+            "count": 80,
+            "rate": 0.3125
+          },
+          {
+            "name": "2",
+            "count": 344,
+            "rate": 0.1686
+          },
+          {
+            "name": "3",
+            "count": 893,
+            "rate": 0.14222
+          },
+          {
+            "name": "4",
+            "count": 153,
+            "rate": 0.17647
+          }
+        ]
+      }
+    ]
+  },
+  "models": [
+    {
+      "id": "rf",
+      "name": "Random Forest",
+      "detail": "Reproduced from the original Random Forest notebook with the recovered original preprocessor.",
+      "features": 34,
+      "auc": 0.72629,
+      "metrics": [
+        {
+          "threshold": 0.1,
+          "accuracy": 0.44898,
+          "precision": 0.17112,
+          "recall": 0.82051,
+          "f1": 0.28319,
+          "matrix": [
+            [
+              100,
+              155
+            ],
+            [
+              7,
+              32
+            ]
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "accuracy": 0.68027,
+          "precision": 0.25664,
+          "recall": 0.74359,
+          "f1": 0.38158,
+          "matrix": [
+            [
+              171,
+              84
+            ],
+            [
+              10,
+              29
+            ]
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "accuracy": 0.79932,
+          "precision": 0.34375,
+          "recall": 0.5641,
+          "f1": 0.42718,
+          "matrix": [
+            [
+              213,
+              42
+            ],
+            [
+              17,
+              22
+            ]
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "accuracy": 0.81633,
+          "precision": 0.32558,
+          "recall": 0.35897,
+          "f1": 0.34146,
+          "matrix": [
+            [
+              226,
+              29
+            ],
+            [
+              25,
+              14
+            ]
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "accuracy": 0.84354,
+          "precision": 0.33333,
+          "recall": 0.17949,
+          "f1": 0.23333,
+          "matrix": [
+            [
+              241,
+              14
+            ],
+            [
+              32,
+              7
+            ]
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "accuracy": 0.86735,
+          "precision": 0.5,
+          "recall": 0.12821,
+          "f1": 0.20408,
+          "matrix": [
+            [
+              250,
+              5
+            ],
+            [
+              34,
+              5
+            ]
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "accuracy": 0.87075,
+          "precision": 0.57143,
+          "recall": 0.10256,
+          "f1": 0.17391,
+          "matrix": [
+            [
+              252,
+              3
+            ],
+            [
+              35,
+              4
+            ]
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "accuracy": 0.87075,
+          "precision": 0.6,
+          "recall": 0.07692,
+          "f1": 0.13636,
+          "matrix": [
+            [
+              253,
+              2
+            ],
+            [
+              36,
+              3
+            ]
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.87075,
+          "precision": 0.66667,
+          "recall": 0.05128,
+          "f1": 0.09524,
+          "matrix": [
+            [
+              254,
+              1
+            ],
+            [
+              37,
+              2
+            ]
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "accuracy": 0.87415,
+          "precision": 1.0,
+          "recall": 0.05128,
+          "f1": 0.09756,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              37,
+              2
+            ]
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.87075,
+          "precision": 1.0,
+          "recall": 0.02564,
+          "f1": 0.05,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              38,
+              1
+            ]
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        }
+      ],
+      "importance": [
+        {
+          "name": "OverTime_Yes",
+          "value": 0.13015
+        },
+        {
+          "name": "MonthlyIncome",
+          "value": 0.1092
+        },
+        {
+          "name": "TotalWorkingYears",
+          "value": 0.07535
+        },
+        {
+          "name": "Age",
+          "value": 0.07521
+        },
+        {
+          "name": "YearsAtCompany",
+          "value": 0.05815
+        },
+        {
+          "name": "StockOptionLevel",
+          "value": 0.05473
+        },
+        {
+          "name": "YearsWithCurrManager",
+          "value": 0.03946
+        },
+        {
+          "name": "JobLevel",
+          "value": 0.03808
+        }
+      ]
+    },
+    {
+      "id": "gb",
+      "name": "Gradient Boosting",
+      "detail": "Original saved classifier; preprocessing rebuilt using the repository build_preprocessor.py recipe.",
+      "features": 51,
+      "auc": 0.79688,
+      "metrics": [
+        {
+          "threshold": 0.1,
+          "accuracy": 0.71088,
+          "precision": 0.27885,
+          "recall": 0.74359,
+          "f1": 0.40559,
+          "matrix": [
+            [
+              180,
+              75
+            ],
+            [
+              10,
+              29
+            ]
+          ]
+        },
+        {
+          "threshold": 0.15,
+          "accuracy": 0.78571,
+          "precision": 0.34615,
+          "recall": 0.69231,
+          "f1": 0.46154,
+          "matrix": [
+            [
+              204,
+              51
+            ],
+            [
+              12,
+              27
+            ]
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "accuracy": 0.81973,
+          "precision": 0.375,
+          "recall": 0.53846,
+          "f1": 0.44211,
+          "matrix": [
+            [
+              220,
+              35
+            ],
+            [
+              18,
+              21
+            ]
+          ]
+        },
+        {
+          "threshold": 0.25,
+          "accuracy": 0.84014,
+          "precision": 0.41304,
+          "recall": 0.48718,
+          "f1": 0.44706,
+          "matrix": [
+            [
+              228,
+              27
+            ],
+            [
+              20,
+              19
+            ]
+          ]
+        },
+        {
+          "threshold": 0.3,
+          "accuracy": 0.85714,
+          "precision": 0.46341,
+          "recall": 0.48718,
+          "f1": 0.475,
+          "matrix": [
+            [
+              233,
+              22
+            ],
+            [
+              20,
+              19
+            ]
+          ]
+        },
+        {
+          "threshold": 0.35,
+          "accuracy": 0.87415,
+          "precision": 0.53333,
+          "recall": 0.41026,
+          "f1": 0.46377,
+          "matrix": [
+            [
+              241,
+              14
+            ],
+            [
+              23,
+              16
+            ]
+          ]
+        },
+        {
+          "threshold": 0.4,
+          "accuracy": 0.87755,
+          "precision": 0.56,
+          "recall": 0.35897,
+          "f1": 0.4375,
+          "matrix": [
+            [
+              244,
+              11
+            ],
+            [
+              25,
+              14
+            ]
+          ]
+        },
+        {
+          "threshold": 0.45,
+          "accuracy": 0.88095,
+          "precision": 0.61111,
+          "recall": 0.28205,
+          "f1": 0.38596,
+          "matrix": [
+            [
+              248,
+              7
+            ],
+            [
+              28,
+              11
+            ]
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.87755,
+          "precision": 0.6,
+          "recall": 0.23077,
+          "f1": 0.33333,
+          "matrix": [
+            [
+              249,
+              6
+            ],
+            [
+              30,
+              9
+            ]
+          ]
+        },
+        {
+          "threshold": 0.55,
+          "accuracy": 0.87415,
+          "precision": 0.58333,
+          "recall": 0.17949,
+          "f1": 0.27451,
+          "matrix": [
+            [
+              250,
+              5
+            ],
+            [
+              32,
+              7
+            ]
+          ]
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.87075,
+          "precision": 0.55556,
+          "recall": 0.12821,
+          "f1": 0.20833,
+          "matrix": [
+            [
+              251,
+              4
+            ],
+            [
+              34,
+              5
+            ]
+          ]
+        },
+        {
+          "threshold": 0.65,
+          "accuracy": 0.86735,
+          "precision": 0.5,
+          "recall": 0.07692,
+          "f1": 0.13333,
+          "matrix": [
+            [
+              252,
+              3
+            ],
+            [
+              36,
+              3
+            ]
+          ]
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.86735,
+          "precision": 0.5,
+          "recall": 0.05128,
+          "f1": 0.09302,
+          "matrix": [
+            [
+              253,
+              2
+            ],
+            [
+              37,
+              2
+            ]
+          ]
+        },
+        {
+          "threshold": 0.75,
+          "accuracy": 0.86735,
+          "precision": 0.5,
+          "recall": 0.05128,
+          "f1": 0.09302,
+          "matrix": [
+            [
+              253,
+              2
+            ],
+            [
+              37,
+              2
+            ]
+          ]
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.87075,
+          "precision": 0.66667,
+          "recall": 0.05128,
+          "f1": 0.09524,
+          "matrix": [
+            [
+              254,
+              1
+            ],
+            [
+              37,
+              2
+            ]
+          ]
+        },
+        {
+          "threshold": 0.85,
+          "accuracy": 0.87075,
+          "precision": 1.0,
+          "recall": 0.02564,
+          "f1": 0.05,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              38,
+              1
+            ]
+          ]
+        },
+        {
+          "threshold": 0.9,
+          "accuracy": 0.86735,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "matrix": [
+            [
+              255,
+              0
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        }
+      ],
+      "importance": [
+        {
+          "name": "MonthlyIncome",
+          "value": 0.1268
+        },
+        {
+          "name": "OverTime_Yes",
+          "value": 0.08363
+        },
+        {
+          "name": "Age",
+          "value": 0.05807
+        },
+        {
+          "name": "JobLevel",
+          "value": 0.04969
+        },
+        {
+          "name": "OverTime_No",
+          "value": 0.04627
+        },
+        {
+          "name": "DistanceFromHome",
+          "value": 0.04552
+        },
+        {
+          "name": "JobInvolvement",
+          "value": 0.04361
+        },
+        {
+          "name": "DailyRate",
+          "value": 0.04357
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "balanced",
+      "title": "Balanced work pattern",
+      "description": "No overtime; strong job satisfaction and work\u2013life balance.",
+      "values": {
+        "OverTime": "No",
+        "JobSatisfaction": 4,
+        "WorkLifeBalance": 4,
+        "EnvironmentSatisfaction": 4
+      },
+      "scores": {
+        "rf": 0.05476,
+        "gb": 0.01673
+      }
+    },
+    {
+      "id": "overtime",
+      "title": "High workload",
+      "description": "Overtime with lower satisfaction and work\u2013life balance.",
+      "values": {
+        "OverTime": "Yes",
+        "JobSatisfaction": 1,
+        "WorkLifeBalance": 1,
+        "EnvironmentSatisfaction": 2
+      },
+      "scores": {
+        "rf": 0.11575,
+        "gb": 0.07228
+      }
+    },
+    {
+      "id": "new",
+      "title": "Early career",
+      "description": "A new role and shorter tenure; all values are hypothetical.",
+      "values": {
+        "YearsAtCompany": 1,
+        "TotalWorkingYears": 2,
+        "YearsInCurrentRole": 1,
+        "YearsSinceLastPromotion": 0,
+        "YearsWithCurrManager": 1,
+        "JobLevel": 1,
+        "OverTime": "No"
+      },
+      "scores": {
+        "rf": 0.10536,
+        "gb": 0.03223
+      }
+    },
+    {
+      "id": "experienced",
+      "title": "Established role",
+      "description": "Longer tenure and consistent satisfaction.",
+      "values": {
+        "YearsAtCompany": 12,
+        "TotalWorkingYears": 16,
+        "YearsInCurrentRole": 8,
+        "YearsSinceLastPromotion": 3,
+        "YearsWithCurrManager": 5,
+        "JobSatisfaction": 3,
+        "OverTime": "No"
+      },
+      "scores": {
+        "rf": 0.04951,
+        "gb": 0.01917
+      }
+    }
+  ],
+  "version": "1.8.0",
+  "notice": "Educational benchmark only. No employee decisions, individual data collection or batch scoring. Scores are uncalibrated, not reliable personal probabilities. The saved artifacts use different training versions; this reproduction uses the version listed here."
+}
