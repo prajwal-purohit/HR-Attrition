@@ -1,1 +1,14 @@
-{"name":"hr-attrition","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","dev":"python -m http.server 3000 --directory public","test":"node --test tests/frontend.test.mjs"},"engines":{"node":">=20"}}
+{
+  "name": "hr-attrition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm test && node scripts/build.mjs",
+    "dev": "python -m http.server 3000 --directory public",
+    "test": "node --test tests/frontend.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
