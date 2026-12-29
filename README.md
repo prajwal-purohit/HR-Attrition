@@ -10,6 +10,7 @@ HR Attrition brings two original machine learning experiments into one responsiv
 
 ### Key features
 
+- Four independent dashboard tabs (Overview, Compare, Scenario lab, Insights), with keyboard navigation and shareable section URLs
 - Side-by-side model metrics, confusion matrices and feature importance
 - Interactive threshold comparison
 - Aggregate dataset exploration by department, overtime and satisfaction
